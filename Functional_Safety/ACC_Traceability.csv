@@ -1,0 +1,7 @@
+Requirement_ID,Safety_Goal_ID,Requirement,Test_Case,Validation_Status
+SR01,SG01,Control acceleration command,TC01_Speed_Control,Partial evidence
+SR02,SG02,Regulate following distance,TC02_Distance_Control,Partial evidence
+SR03,SG02,Apply emergency braking,TC03_Emergency_Braking,Partial evidence
+SR04,SG04,Detect invalid distance input,TC04_Sensor_Fault,Tested scenario
+SR05,SG04,Activate sensor fault mode,TC04_Sensor_Fault,Tested scenario
+SR06,SG03,Prevent unintended braking,Not executed,Not tested

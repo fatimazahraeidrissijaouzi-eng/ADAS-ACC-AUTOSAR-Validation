@@ -1,0 +1,5 @@
+ID,Malfunction,Operating_Scenario,Hazardous_Event,Severity,Exposure,Controllability,ASIL
+H01,Unintended acceleration,Highway driving,Rear-end collision,S3,E4,C3,D
+H02,Insufficient braking,Vehicle ahead slowing,Collision,S3,E4,C3,D
+H03,Unintended braking,Highway driving,Rear-end collision,S3,E4,C2,C
+H04,Incorrect distance measurement,Following another vehicle,Unsafe following distance,S3,E4,C3,D

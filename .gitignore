@@ -1,0 +1,40 @@
+# MATLAB temporary files
+*.autosave
+*.asv
+*.slxc
+slprj/
+
+# Generated build directories
+*_autosar_rtw/
+*_ert_rtw/
+tmwinternal/
+
+# Compilation artifacts
+*.exe
+*.obj
+*.o
+*.dll
+*.mexw64
+*.rsp
+*.bat
+*.mk
+*.dmr
+*.tmw
+
+# Generated build metadata
+buildInfo.mat
+codeInfo.mat
+compileInfo.mat
+rtwtypeschksum.mat
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+# Pending redistribution review
+AUTOSAR_Architecture/Generated_Code/
+SIL_Results/ACC_MIL_SIL_Results.mat

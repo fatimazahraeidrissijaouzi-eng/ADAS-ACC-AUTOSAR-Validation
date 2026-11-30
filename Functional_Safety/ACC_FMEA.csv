@@ -1,0 +1,6 @@
+ID,Component,Failure_Mode,Effect,Detection,Mitigation,Validation_Status
+F01,Distance sensor,Invalid measurement,Incorrect distance,Range validation,Sensor fault mode,Tested
+F02,Distance sensor,Frozen measurement,Unsafe distance,Plausibility monitoring,Fault handling,Not tested
+F03,Speed sensor,Incorrect speed,Incorrect acceleration,Speed plausibility check,Fault handling,Not tested
+F04,ACC Controller,Incorrect acceleration,Unsafe command,Output monitoring,Acceleration limitation,Partially tested
+F05,Communication,Signal loss,Missing sensor data,Timeout detection,Fault handling,Not tested

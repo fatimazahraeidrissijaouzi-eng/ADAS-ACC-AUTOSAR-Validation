@@ -1,0 +1,5 @@
+Test_Case,Status,Details
+TC01_Speed_Control,PASS,OK
+TC02_Distance_Control,PASS,OK
+TC03_Emergency_Braking,PASS,OK
+TC04_Sensor_Fault,PASS,OK

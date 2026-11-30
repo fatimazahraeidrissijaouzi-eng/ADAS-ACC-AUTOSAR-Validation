@@ -1,0 +1,5 @@
+Safety_Goal_ID,Safety_Goal,Hazard_ID
+SG01,Prevent hazardous unintended acceleration,H01
+SG02,Maintain safe following distance,H02
+SG03,Prevent hazardous unintended braking,H03
+SG04,Detect invalid distance measurements,H04
